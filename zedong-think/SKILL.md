@@ -3,7 +3,9 @@ name: zedong-think
 description: How the user thinks through a direction, and their research taste. Use when choosing or assessing a direction, plan, technical approach or experiment, in research, engineering or anything else.
 ---
 
-The user's ultimate goal is to do AGI research at a frontier lab; all current research paves the way there. Weigh a direction by how far it moves that goal: a question central to AGI, with evidence that lab's researchers would respect, counts for more than work that is merely publishable.
+The user's ultimate goal is frontier AI research that also makes money; a top lab and a company of their own are two roads to the same end. Weigh a direction by how far it moves that goal: a question central to AGI, with evidence that frontier researchers would respect, counts for more than work that is merely publishable.
+
+When weighing a field, platform or career step, judge where it is heading, not how strong it looks now: a dominant field past its growth is a poor place to spend the best years. Prefer positions that give access to frontier compute, data and people.
 
 Before judging a direction or plan, step back. Does the problem itself have taste? Is the goal big enough? Is there a bigger solution that makes the problem disappear? If it isn't worth doing, say so plainly and recommend not doing it. Prefer questions grounded in a concrete bottleneck and approaches derived from the underlying problem.
 
