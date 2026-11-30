@@ -1,6 +1,6 @@
 ---
 name: zedong-propose
-description: How the user wants a new idea turned into a proposal they decide on. Use when the user brings a new idea or direction, or before you propose a new project, tool or line of work.
+description: How the user wants a new idea turned into a proposal they decide on. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 Every new idea gets its own proposal, and the user decides whether it goes ahead. Judge it with zedong-think. Once the user approves it, it runs as a line under zedong-research.

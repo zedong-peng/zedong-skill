@@ -1,6 +1,6 @@
 ---
 name: zedong-think
-description: How the user thinks through a direction, and their research taste. Use when choosing or assessing a direction, plan, technical approach or experiment, in research, engineering or anything else.
+description: How the user thinks through a direction, plan, technical approach or experiment, and their research taste. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 The user's ultimate goal is frontier AI research, at a top lab or in a company of their own; the two are roads to the same end, and either pays well, so money is not a separate aim. Weigh a direction by how far it moves that goal: a question central to AGI, with evidence that frontier researchers would respect, counts for more than work that is merely publishable.
