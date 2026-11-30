@@ -1,6 +1,6 @@
 ---
 name: zedong-ci
-description: How the user wants a failing GitHub Actions workflow diagnosed. Use when a workflow, CI check or scheduled job keeps failing, or CI failure mail piles up.
+description: How the user wants a failing GitHub Actions workflow diagnosed. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 Find when it started failing, which jobs fail, and whether every trigger fails or only `schedule`. Read the first real error in the log, not the cascade after it.

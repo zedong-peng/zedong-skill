@@ -1,6 +1,6 @@
 ---
 name: zedong-html-fig
-description: The user's HTML figure format, with PDF export for LaTeX. Use when creating or revising an HTML figure for a paper, page or talk.
+description: The user's HTML figure format for a paper, page or talk, with PDF export for LaTeX. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 A figure is one self-contained HTML file. Match its intended display size and the surrounding document's typography so it reads as part of the page.

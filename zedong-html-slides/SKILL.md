@@ -1,6 +1,6 @@
 ---
 name: zedong-html-slides
-description: The user's visual style and reusable template for standalone HTML slide decks. Use when creating or editing an HTML presentation.
+description: The user's visual style and reusable template for standalone HTML slide decks. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 An HTML deck is one file the user can forward and open offline, with its assets embedded. [The example deck](assets/deck.html) provides a reusable starting point. Editorial taste is in zedong-write; HTML figures use zedong-html-fig.

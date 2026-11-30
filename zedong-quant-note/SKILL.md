@@ -1,6 +1,6 @@
 ---
 name: zedong-quant-note
-description: How the user records a trading strategy, paper, post or experiment in their quant research repo. Use when writing such a note.
+description: How the user records a trading strategy, paper, post or experiment in their quant research repo. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 The repo sets the form: read its README, `CLAUDE.md` or `AGENTS.md`, state file and a few recent notes, and match their language (often Chinese), headings, tone, file naming and commit style. If there is a survey or index table, add one row.

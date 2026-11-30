@@ -1,6 +1,6 @@
 ---
 name: zedong-mail
-description: 读、分拣、汇报 Zedong 的邮件（个人 Gmail、iCloud、学校邮箱）时用：每类邮件怎么认、做什么、要不要起草回复。
+description: Zedong 的邮件（个人 Gmail、iCloud、学校邮箱）怎么读、分拣、汇报：每类邮件怎么认、做什么、要不要起草回复。只在用户点名这个 skill，或用户点名的 skill 指向它时使用。
 ---
 三个邮箱：个人 Gmail（大部分账单、开发工具、银行）、iCloud（旅行、AI 服务登录、Apple 隐藏地址转发）、学校邮箱（学院教务、期刊审稿、会议、LinkedIn、野鸡会议）。分类依据是 2026-09 到 2026-11 实际收到的邮件。
 

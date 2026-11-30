@@ -4,6 +4,7 @@
 - A skill holds the user's taste, not patches. Models keep getting stronger, so a rule that corrects today's model soon goes stale; taste does not. Test each line: would a much stronger model, without it, still do what the user wants? Then delete it. A rule for one project goes in that project's `CLAUDE.md`. Prefer deleting to adding.
 - A skill sets taste, not every choice. What the work should decide, such as a paper's sections or a talk's format, stays with the model or the user.
 - Skills split by what the user does, named `zedong-<action>`: think, research, write. Below them, sub-skills split by medium, named `zedong-<medium>`: `html-fig`, `html-slides`. A sub-skill can serve several parents, which point to it.
+- A skill runs only when the user names it, or when a skill they named points to it. Every `description` ends by saying so, so that no skill starts by itself.
 - Threads on several machines invoke the skills by name: keep each directory name and its `name:` field.
 - Skills are installed as links (`install.sh`), so a pushed commit takes effect in the next session; other machines pull.
 - Commit and push to main.

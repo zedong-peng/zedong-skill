@@ -1,6 +1,6 @@
 ---
 name: zedong-write
-description: The user's editorial taste for technical writing. Use when drafting or revising a technical page, blog post or paper for the user.
+description: The user's editorial taste for technical writing, such as a technical page, blog post or paper. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 The user's reference is Anthropic's blog and research reports: concise, technically assured, with research taste in the claims and the evidence chosen to support them.

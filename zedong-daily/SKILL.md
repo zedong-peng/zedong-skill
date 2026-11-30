@@ -1,6 +1,6 @@
 ---
 name: zedong-daily
-description: What the user wants in the morning briefing. Use when writing their daily report of mail and news.
+description: What the user wants in the morning briefing of mail and news. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 One message each morning, in Chinese, mail first, then news. Say nothing when nothing matters.

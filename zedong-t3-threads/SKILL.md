@@ -1,6 +1,6 @@
 ---
 name: zedong-t3-threads
-description: How to look through the user's T3 Code threads. Use when asked to see, search or summarize their T3 Code threads or conversations.
+description: How to look through, search or summarize the user's T3 Code threads. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 Read-only. T3 Code keeps its state in a local SQLite file; open it read-only and never write to it, or ask T3 itself.

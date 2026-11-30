@@ -1,6 +1,6 @@
 ---
 name: zedong-research
-description: The user's conventions for running an ongoing research or engineering project, including ownership, resources, records and reporting. Use when starting, continuing or reporting such a project.
+description: The user's conventions for running an ongoing research or engineering project, including ownership, resources, records and reporting. Use only when the user names this skill, or a skill they named points to it.
 ---
 
 The user prefers one long-lived owner thread per research line, working in that line's repo. Within the agreed scope, the owner chooses direction and method; bold experiments and failed tries are welcome. A new idea starts as a proposal (zedong-propose). Research taste is in zedong-think; editorial taste is in zedong-write.
