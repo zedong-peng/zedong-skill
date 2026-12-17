@@ -1,20 +1,32 @@
 # zedong-skill
 
-Zedong Peng's agent skills, one per thing the user does, and three for the media they share:
+Zedong Peng's agent skills, split into top-level actions (`zedong-<action>`) and shared medium sub-skills (`zedong-<medium>`):
+
+![zedong-skill hierarchy](assets/skills-overview.png)
+
+### Core actions
 
 - `zedong-think`: thinking through a direction in research, engineering or anything else: stepping back, the question, the experiment.
 - `zedong-propose`: turning a new idea into a proposal the user decides on: what already exists, whether it is research.
 - `zedong-research`: running a research or engineering line: ownership, limits, records and reports.
-- `zedong-audit`: auditing a whole project: fix what is sure, list the rest for review.
 - `zedong-write`: editorial taste for technical writing.
-- `zedong-daily`: what the morning briefing covers: mail worth answering, then training and major news.
-- `zedong-mail`: sorting mail across the three inboxes: what each kind is, what to do, when to draft a reply (in Chinese).
-- `zedong-ci`: diagnosing a GitHub Actions workflow that keeps failing.
-- `zedong-t3-threads`: reading and summarizing T3 Code threads, read-only.
-- `zedong-quant-note`: recording a strategy, paper or experiment in the quant research repo, judged before it is written down.
+
+### Medium sub-skills
+
+- `zedong-paper-write`: AI/ML paper writing guide, verbatim from [Zhuang Liu Lab's writing-guide](https://github.com/zlab-princeton-internal/writing-guide).
+- `zedong-paper-fig`: AI/ML paper figure and table guide, verbatim from [Zhuang Liu Lab's figure-guide](https://github.com/zlab-princeton-internal/figure-guide).
 - `zedong-html-fig`: drawing a figure in HTML, at print size, for a paper, page or talk.
 - `zedong-html-slides`: giving a talk as an offline, figure-led HTML deck.
 - `zedong-html-blog`: a standalone HTML blog or survey page, in the site's theme, which follows Anthropic's articles.
+
+### Standalone actions
+
+- `zedong-daily`: what the morning briefing covers: mail worth answering, then training and major news.
+- `zedong-mail`: sorting mail across the three inboxes: what each kind is, what to do, when to draft a reply (in Chinese).
+- `zedong-audit`: auditing a whole project: fix what is sure, list the rest for review.
+- `zedong-ci`: diagnosing a GitHub Actions workflow that keeps failing.
+- `zedong-t3-threads`: reading and summarizing T3 Code threads, read-only.
+- `zedong-quant-note`: recording a strategy, paper or experiment in the quant research repo, judged before it is written down.
 
 They hold taste, not patches: models keep getting stronger, and a rule that corrects today's model soon goes stale.
 

@@ -12,3 +12,5 @@ Figures and tables speak for the work. Cut prose and caption notes that repeat w
 Restraint is the aesthetic, in words and in design. Someone wearing more than a few colors looks untasteful; so does a page with many fonts, sizes, colors or levels of hierarchy. There is no fixed count, only no excess and no clutter. Fonts, colors and heading levels are chosen by the same rule.
 
 Default to English for technical writing addressed to peers.
+
+Medium sub-skills: `zedong-paper-write` and `zedong-paper-fig` for AI/ML papers, `zedong-html-blog` for standalone pages, `zedong-html-slides` for decks, and `zedong-html-fig` for HTML figures.
