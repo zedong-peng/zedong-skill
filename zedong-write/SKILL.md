@@ -7,7 +7,7 @@ The user's reference is Anthropic's blog and research reports: concise, technica
 
 Less is more. Prefer a focused account of what is new and hard over exhaustive coverage. Write for a smart outsider with little time.
 
-Figures and tables speak for the work. Cut prose and caption notes that repeat what a figure, a table's headers or a nearby command already shows, and use few percentages and multipliers; let readers read the numbers. Leave out what was not done or not measured unless a reader would be misled. Other people's work gets only what places yours, not a description of its own.
+Figures and tables speak for the work. Every post carries at least one lead visual (a diagram or data figure for technical posts, or a restrained warm-paper editorial illustration for essays), which also serves as its 16:9 cover. Cut prose and caption notes that repeat what a figure, a table's headers or a nearby command already shows, and use few percentages and multipliers; let readers read the numbers. Leave out what was not done or not measured unless a reader would be misled. Other people's work gets only what places yours, not a description of its own.
 
 Restraint is the aesthetic, in words and in design. Someone wearing more than a few colors looks untasteful; so does a page with many fonts, sizes, colors or levels of hierarchy. There is no fixed count, only no excess and no clutter. Fonts, colors and heading levels are chosen by the same rule.
 
