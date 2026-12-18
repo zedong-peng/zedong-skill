@@ -11,8 +11,10 @@ Zedong Peng's agent skills, split into top-level actions (`zedong-<action>`) and
 - `zedong-research`: running a research or engineering line: ownership, limits, records and reports.
 - `zedong-write`: editorial taste for technical writing.
 
-### Medium sub-skills
+### Shared sub-skills
 
+- `llmwiki-query`: read-only querying of the personal literature wiki.
+- `llmwiki-collect`: ingesting papers and blogs into the literature wiki, and validating archive layout.
 - `zedong-paper-write`: AI/ML paper writing guide, verbatim from [Zhuang Liu Lab's writing-guide](https://github.com/zlab-princeton-internal/writing-guide).
 - `zedong-paper-fig`: AI/ML paper figure and table guide, verbatim from [Zhuang Liu Lab's figure-guide](https://github.com/zlab-princeton-internal/figure-guide).
 - `zedong-html-fig`: drawing a figure in HTML, at print size, for a paper, page or talk.
