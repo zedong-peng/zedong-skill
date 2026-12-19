@@ -7,7 +7,7 @@ Zedong Peng's agent skills, split into top-level actions (`zedong-<action>`) and
 ### Core actions
 
 - `zedong-think`: thinking through a direction in research, engineering or anything else: stepping back, the question, the experiment, and turning a new idea into a proposal the user decides on.
-- `zedong-research`: running a research or engineering line: ownership, limits, records and reports.
+- `zedong-research`: running a research or engineering line: ownership, limits, records, reports and its experiment page.
 - `zedong-write`: editorial taste for technical writing.
 
 ### Shared sub-skills
