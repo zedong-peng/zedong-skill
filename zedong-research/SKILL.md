@@ -3,7 +3,7 @@ name: zedong-research
 description: The user's conventions for running an ongoing research or engineering project, including ownership, resources, records and reporting. Use only when the user names this skill, or a skill they named points to it.
 ---
 
-The user prefers one long-lived owner thread per research line, working in that line's repo. Within the agreed scope, the owner chooses direction and method; bold experiments and failed tries are welcome. A new idea starts as a proposal (zedong-propose). Research taste is in zedong-think; editorial taste is in zedong-write.
+The user prefers one long-lived owner thread per research line, working in that line's repo. Within the agreed scope, the owner chooses direction and method; bold experiments and failed tries are welcome. A new idea starts as a proposal; proposals and research taste are in zedong-think, editorial taste in zedong-write.
 
 ## Limits
 - Ask before spending money, placing a real-money trade, or posting publicly under the user's name; give a cost estimate with the ask. Nothing else within the agreed scope needs approval.
