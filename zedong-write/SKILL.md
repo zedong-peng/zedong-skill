@@ -13,4 +13,4 @@ Restraint is the aesthetic, in words and in design. Someone wearing more than a 
 
 Default to English for technical writing addressed to peers.
 
-Medium sub-skills: `zedong-paper-write` and `zedong-paper-fig` for AI/ML papers, `zedong-html-blog` for standalone pages, `zedong-html-slides` for decks, and `zedong-html-fig` for HTML figures.
+Medium sub-skills: `zedong-html-blog` for standalone pages and `zedong-html-slides` for decks.

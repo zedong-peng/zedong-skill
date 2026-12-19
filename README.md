@@ -15,11 +15,15 @@ Zedong Peng's agent skills, split into top-level actions (`zedong-<action>`) and
 
 - `llmwiki-query`: read-only querying of the personal literature wiki.
 - `llmwiki-collect`: ingesting papers and blogs into the literature wiki, and validating archive layout.
-- `zedong-paper-write`: AI/ML paper writing guide, verbatim from [Zhuang Liu Lab's writing-guide](https://github.com/zlab-princeton-internal/writing-guide).
-- `zedong-paper-fig`: AI/ML paper figure and table guide, verbatim from [Zhuang Liu Lab's figure-guide](https://github.com/zlab-princeton-internal/figure-guide).
-- `zedong-html-fig`: drawing a figure in HTML, at print size, for a paper, page or talk.
 - `zedong-html-slides`: giving a talk as an offline, figure-led HTML deck.
 - `zedong-html-blog`: a standalone HTML blog or survey page, in the site's theme, which follows Anthropic's articles.
+
+### Standalone guides
+
+Kept verbatim from upstream under CC BY 4.0, and used only when named; none of the skills above points to them.
+
+- `zlab-writing-guide`: [Zhuang Liu Lab's AI/ML paper writing guide](https://github.com/zlab-princeton-internal/writing-guide), synced at `95d019a`.
+- `zlab-figure-guide`: [Zhuang Liu Lab's AI/ML paper figure and table guide](https://github.com/zlab-princeton-internal/figure-guide), synced at `012037c`.
 
 ### Standalone actions
 

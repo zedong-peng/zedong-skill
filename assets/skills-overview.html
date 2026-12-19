@@ -62,6 +62,7 @@
   .core { fill: #483e8c; }
   .medium { fill: #1b76d2; }
   .ops { fill: #dc8969; }
+  .guide { fill: #7a7a7a; }
   .arrow {
     fill: none;
     stroke: #000000;
@@ -72,7 +73,7 @@
 </style>
 </head>
 <body>
-<svg viewBox="0 0 1084 490" width="1084" height="490" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hierarchy of zedong-skill: Layer 1 core actions (propose, research, write, think), Layer 2 shared sub-skills (llmwiki-query, llmwiki-collect, paper-write, paper-fig, html-blog, html-slides, html-fig), and standalone operations actions (mail, daily, audit, ci, t3-threads, quant-note).">
+<svg viewBox="0 0 1084 490" width="1084" height="490" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hierarchy of zedong-skill: Layer 1 core actions (propose, research, write, think), Layer 2 shared sub-skills (llmwiki-query, llmwiki-collect, html-blog, html-slides), standalone verbatim guides (zlab-writing-guide, zlab-figure-guide), and standalone operations actions (mail, daily, audit, ci, t3-threads, quant-note).">
   <defs>
     <marker id="arr" viewBox="0 0 10 8" refX="8.5" refY="4" markerWidth="7.5" markerHeight="6" orient="auto">
       <path d="M 0 0.8 L 9 4 L 0 7.2 L 1.8 4 Z" fill="#000000"/>
@@ -138,53 +139,37 @@
   <text x="119" y="398" class="box-label">llmwiki-collect</text>
   <text x="119" y="430" class="gloss">ingest &amp; validate</text>
 
-  <!-- Sub-group 2: Paper (Zhuang Liu Lab, verbatim) -->
-  <rect x="228" y="266" width="234" height="178" rx="6" fill="#dcebfb"/>
-  <text x="240" y="285" class="group-title">Paper (Zhuang Liu Lab, verbatim)</text>
+  <!-- Sub-group 2: Standalone verbatim guides (no parent points here) -->
+  <rect x="228" y="266" width="234" height="178" rx="6" fill="#f0f0f0" stroke="#9a9a9a" stroke-dasharray="4 3"/>
+  <text x="240" y="285" class="group-title">Standalone: Zhuang Liu Lab, verbatim</text>
 
-  <text x="345" y="305" class="gloss">writing-guide</text>
-  <rect x="258" y="312" width="174" height="32" class="box medium"/>
-  <text x="345" y="328" class="box-label">zedong-paper-write</text>
+  <text x="345" y="305" class="gloss">paper writing</text>
+  <rect x="258" y="312" width="174" height="32" class="box guide"/>
+  <text x="345" y="328" class="box-label">zlab-writing-guide</text>
 
-  <line x1="345" y1="344" x2="345" y2="380" class="arrow" marker-end="url(#arr)"/>
-  <text x="353" y="366" class="edge-label" text-anchor="start">figures</text>
-
-  <rect x="258" y="382" width="174" height="32" class="box medium"/>
-  <text x="345" y="398" class="box-label">zedong-paper-fig</text>
-  <text x="345" y="430" class="gloss">figure-guide</text>
+  <rect x="258" y="382" width="174" height="32" class="box guide"/>
+  <text x="345" y="398" class="box-label">zlab-figure-guide</text>
+  <text x="345" y="430" class="gloss">paper figures &amp; tables</text>
 
   <!-- Sub-group 3: HTML (self-contained) -->
   <rect x="478" y="266" width="342" height="178" rx="6" fill="#dcebfb"/>
   <text x="490" y="285" class="group-title">HTML (self-contained)</text>
 
-  <text x="568" y="305" class="gloss">standalone pages</text>
-  <rect x="492" y="312" width="152" height="32" class="box medium"/>
-  <text x="568" y="328" class="box-label">zedong-html-blog</text>
+  <rect x="492" y="340" width="152" height="32" class="box medium"/>
+  <text x="568" y="356" class="box-label">zedong-html-blog</text>
+  <text x="568" y="388" class="gloss">standalone pages</text>
 
-  <text x="734" y="305" class="gloss">offline decks</text>
-  <rect x="656" y="312" width="156" height="32" class="box medium"/>
-  <text x="734" y="328" class="box-label">zedong-html-slides</text>
-
-  <rect x="572" y="382" width="158" height="32" class="box medium"/>
-  <text x="651" y="398" class="box-label">zedong-html-fig</text>
-  <text x="651" y="430" class="gloss">HTML to cropped vector PDF</text>
-
-  <!-- Layer 2 internal arrows -->
-  <line x1="598" y1="344" x2="598" y2="380" class="arrow" marker-end="url(#arr)"/>
-  <line x1="704" y1="344" x2="704" y2="380" class="arrow" marker-end="url(#arr)"/>
-
-  <!-- Cross-medium arrow: html-fig -> paper-fig -->
-  <line x1="572" y1="398" x2="434" y2="398" class="arrow" marker-end="url(#arr)"/>
-  <text x="503" y="391" class="edge-label" text-anchor="middle">paper conventions</text>
+  <rect x="656" y="340" width="156" height="32" class="box medium"/>
+  <text x="734" y="356" class="box-label">zedong-html-slides</text>
+  <text x="734" y="388" class="gloss">offline decks</text>
 
   <!-- Parent -> Child bridge 1: propose & research -> Literature -->
   <path d="M 88 94 L 88 203 L 336 203" class="arrow"/>
   <path d="M 336 94 L 336 244 L 119 244 L 119 264" class="arrow" marker-end="url(#arr)"/>
   <text x="344" y="153" class="edge-label" text-anchor="start">literature</text>
 
-  <!-- Parent -> Child bridge 2: zedong-write -> Paper & HTML -->
-  <path d="M 622 94 L 622 244 L 392 244 L 392 264" class="arrow" marker-end="url(#arr)"/>
-  <path d="M 622 244 L 651 244 L 651 264" class="arrow" marker-end="url(#arr)"/>
+  <!-- Parent -> Child bridge 2: zedong-write -> HTML -->
+  <path d="M 622 94 L 622 244 L 649 244 L 649 264" class="arrow" marker-end="url(#arr)"/>
   <text x="630" y="153" class="edge-label" text-anchor="start">medium sub-skills</text>
 
   <!-- ================= RIGHT COLUMN: STANDALONE ACTIONS ================= -->
@@ -223,7 +208,7 @@
   <text x="960" y="443" class="gloss">quant notes</text>
 
   <!-- Footer rule -->
-  <text x="542" y="478" class="note">All 17 skills run only when named by the user, or when a named parent points to it. Drawn with zedong-paper-fig + zedong-html-fig.</text>
+  <text x="542" y="478" class="note">All 16 skills run only when named by the user, or when a named parent points to it.</text>
 </svg>
 </body>
 </html>
