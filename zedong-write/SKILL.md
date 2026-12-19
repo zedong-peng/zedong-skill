@@ -1,6 +1,7 @@
 ---
 name: zedong-write
 description: The user's editorial taste for technical writing, such as a technical page, blog post or paper. Use only when the user names this skill, or a skill they named points to it.
+disable-model-invocation: true
 ---
 
 The user's reference is Anthropic's blog and research reports: concise, technically assured, with research taste in the claims and the evidence chosen to support them.
@@ -13,4 +14,4 @@ Restraint is the aesthetic, in words and in design. Someone wearing more than a 
 
 Default to English for technical writing addressed to peers.
 
-Medium sub-skills: `zedong-html-blog` for standalone pages and `zedong-html-slides` for decks.
+Medium sub-skills: [`zedong-html-blog`](../zedong-html-blog/SKILL.md) for standalone pages and [`zedong-html-slides`](../zedong-html-slides/SKILL.md) for decks.

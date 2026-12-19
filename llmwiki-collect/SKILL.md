@@ -1,6 +1,7 @@
 ---
 name: llmwiki-collect
 description: Ingest academic papers and blogs into a personal Markdown wiki, or validate reference archives. Use only when the user names this skill, or a skill they named points to it.
+disable-model-invocation: true
 ---
 
 Use the target wiki's AGENTS.md and existing conventions.

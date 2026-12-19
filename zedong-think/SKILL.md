@@ -1,6 +1,7 @@
 ---
 name: zedong-think
 description: How the user thinks through a direction, plan, technical approach, experiment or new idea, their research taste, and how a new idea becomes a proposal they decide on. Use only when the user names this skill, or a skill they named points to it.
+disable-model-invocation: true
 ---
 
 The user's ultimate goal is frontier AI research, at a top lab or in a company of their own; the two are roads to the same end, and either pays well, so money is not a separate aim. Weigh a direction by how far it moves that goal: a question central to AGI, with evidence that frontier researchers would respect, counts for more than work that is merely publishable.
@@ -17,4 +18,4 @@ Value elapsed time to a useful conclusion when choosing experiments. Before runn
 
 ## New ideas
 
-Every new idea gets its own proposal, and the user decides whether it goes ahead. First find out what already exists: products, open-source projects, leaderboards, papers and blogs (check the literature wiki with `llmwiki-query`, and archive new references with `llmwiki-collect`). Keep the proposal short: the question, what already exists and the gap that leaves, and a plain recommendation. Once the user approves it, it runs as a line under zedong-research.
+Every new idea gets its own proposal, and the user decides whether it goes ahead. First find out what already exists: products, open-source projects, leaderboards, papers and blogs (check the literature wiki with [`llmwiki-query`](../llmwiki-query/SKILL.md), and archive new references with [`llmwiki-collect`](../llmwiki-collect/SKILL.md)). Keep the proposal short: the question, what already exists and the gap that leaves, and a plain recommendation. Once the user approves it, it runs as a line under [`zedong-research`](../zedong-research/SKILL.md).

@@ -1,6 +1,7 @@
 ---
 name: zedong-html-blog
 description: The user's style for a standalone HTML blog or survey page. Use only when the user names this skill, or a skill they named points to it.
+disable-model-invocation: true
 ---
 
 The page takes the theme of zedongpeng.com and sets no fonts or colors of its own. Start from https://zedongpeng.com/assets/template/page.html, which links the site's stylesheet and loads its header.

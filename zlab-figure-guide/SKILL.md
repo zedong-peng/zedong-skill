@@ -1,6 +1,7 @@
 ---
 name: zlab-figure-guide
 description: Zhuang Liu Lab's AI/ML paper figure and table guide, verbatim from zlab-princeton-internal/figure-guide (CC BY 4.0). Use only when the user names this skill, or a skill they named points to it.
+disable-model-invocation: true
 ---
 
 # Figure & Table Guide

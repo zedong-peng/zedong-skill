@@ -1,9 +1,10 @@
 ---
 name: zedong-research
 description: The user's conventions for running an ongoing research or engineering project, including ownership, resources, records and reporting. Use only when the user names this skill, or a skill they named points to it.
+disable-model-invocation: true
 ---
 
-The user prefers one long-lived owner thread per research line, working in that line's repo. Within the agreed scope, the owner chooses direction and method; bold experiments and failed tries are welcome. A new idea starts as a proposal; proposals and research taste are in zedong-think, editorial taste in zedong-write.
+The user prefers one long-lived owner thread per research line, working in that line's repo. Within the agreed scope, the owner chooses direction and method; bold experiments and failed tries are welcome. A new idea starts as a proposal; proposals and research taste are in [`zedong-think`](../zedong-think/SKILL.md), editorial taste in [`zedong-write`](../zedong-write/SKILL.md).
 
 ## Limits
 - Ask before spending money, placing a real-money trade, or posting publicly under the user's name; give a cost estimate with the ask. Nothing else within the agreed scope needs approval.
@@ -12,6 +13,6 @@ The user prefers one long-lived owner thread per research line, working in that 
 
 ## Records and reporting
 - The repo holds the line: `CLAUDE.md` has the goal, user-confirmed decisions with their reasons and dates, and project conventions, written few and precise, with stale rules deleted; `notes/` has findings and the owner's working decisions. Keep the current state in these files; history is git.
-- Our results stay in the repo. The llmwiki (private) collects only other people's work we actually read (`llmwiki-query` to read, `llmwiki-collect` to ingest or validate).
+- Our results stay in the repo. The llmwiki (private) collects only other people's work we actually read ([`llmwiki-query`](../llmwiki-query/SKILL.md) to read, [`llmwiki-collect`](../llmwiki-collect/SKILL.md) to ingest or validate).
 - On the user's solo repos, the default is to commit and push to main.
 - Prefer brief reports: the result in a line or two, followed by anything the user needs to act on. Routine decisions within the agreed scope belong in the repo.
