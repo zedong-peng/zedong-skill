@@ -26,11 +26,8 @@ Kept verbatim from upstream under CC BY 4.0, and used only when named; none of t
 
 ### Standalone actions
 
-- `zedong-daily`: what the morning briefing covers: mail worth answering, then training and major news.
-- `zedong-mail`: sorting mail across the three inboxes: what each kind is, what to do, when to draft a reply (in Chinese).
 - `zedong-audit`: auditing a whole project: fix what is sure, list the rest for review.
 - `zedong-ci`: diagnosing a GitHub Actions workflow that keeps failing.
-- `zedong-t3-threads`: reading and summarizing T3 Code threads, read-only.
 - `zedong-quant-note`: recording a strategy, paper or experiment in the quant research repo, judged before it is written down.
 
 They hold taste, not patches: models keep getting stronger, and a rule that corrects today's model soon goes stale.

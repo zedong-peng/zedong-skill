@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>zedong-skill hierarchy</title>
 <style>
-  @page { size: 1084px 490px; margin: 0; }
+  @page { size: 1084px 394px; margin: 0; }
   * { box-sizing: border-box; }
   html, body {
     margin: 0;
@@ -73,132 +73,92 @@
 </style>
 </head>
 <body>
-<svg viewBox="0 0 1084 490" width="1084" height="490" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hierarchy of zedong-skill: Layer 1 core actions (think, research, write), Layer 2 shared sub-skills (llmwiki-query, llmwiki-collect, html-blog, html-slides), standalone verbatim guides (zlab-writing-guide, zlab-figure-guide), and standalone operations actions (mail, daily, audit, ci, t3-threads, quant-note).">
+<svg viewBox="0 0 1084 394" width="1084" height="394" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hierarchy of zedong-skill: Layer 1 core actions (think, research, write), Layer 2 shared sub-skills (llmwiki-query, llmwiki-collect, html-blog, html-slides), standalone verbatim guides (zlab-writing-guide, zlab-figure-guide), and standalone actions (audit, ci, quant-note).">
   <defs>
     <marker id="arr" viewBox="0 0 10 8" refX="8.5" refY="4" markerWidth="7.5" markerHeight="6" orient="auto">
       <path d="M 0 0.8 L 9 4 L 0 7.2 L 1.8 4 Z" fill="#000000"/>
     </marker>
   </defs>
 
-  <rect x="0" y="0" width="1084" height="490" fill="#ffffff"/>
+  <rect x="0" y="0" width="1084" height="394" fill="#ffffff"/>
 
-  <!-- ================= LEFT COLUMN: HIERARCHICAL CORE & SUB-SKILLS ================= -->
-
-  <!-- Band 1: Layer 1 Core Actions -->
-  <rect x="12" y="12" width="822" height="184" rx="8" fill="#f2f0f9"/>
+  <!-- Layer 1: core actions -->
+  <rect x="12" y="12" width="822" height="100" rx="8" fill="#f2f0f9"/>
   <text x="26" y="32" class="band-title">Layer 1: Core actions (zedong-&lt;action&gt;)</text>
 
-  <!-- Top row glosses -->
   <text x="117" y="54" class="gloss">taste &amp; proposals</text>
-  <text x="332" y="54" class="gloss">own a project line</text>
-  <text x="622" y="54" class="gloss">editorial taste</text>
-
-  <!-- Core action boxes -->
   <rect x="44" y="62" width="146" height="32" class="box core"/>
   <text x="117" y="78" class="box-label">zedong-think</text>
 
+  <text x="332" y="54" class="gloss">own a project line</text>
   <rect x="256" y="62" width="152" height="32" class="box core"/>
   <text x="332" y="78" class="box-label">zedong-research</text>
 
+  <text x="622" y="54" class="gloss">editorial taste</text>
   <rect x="556" y="62" width="132" height="32" class="box core"/>
   <text x="622" y="78" class="box-label">zedong-write</text>
 
-  <!-- Layer 1 arrows -->
   <line x1="190" y1="78" x2="254" y2="78" class="arrow" marker-end="url(#arr)"/>
   <text x="222" y="71" class="edge-label" text-anchor="middle">approve</text>
-
   <line x1="408" y1="78" x2="554" y2="78" class="arrow" marker-end="url(#arr)"/>
   <text x="481" y="71" class="edge-label" text-anchor="middle">write up</text>
 
-  <!-- Band 2: Layer 2 Shared Sub-skills -->
-  <rect x="12" y="210" width="822" height="248" rx="8" fill="#edf4fc"/>
-  <text x="26" y="231" class="band-title">Layer 2: Shared sub-skills (literature &amp; media)</text>
+  <!-- Layer 2: shared sub-skills -->
+  <rect x="12" y="126" width="822" height="166" rx="8" fill="#edf4fc"/>
+  <text x="26" y="147" class="band-title">Layer 2: Shared sub-skills (literature &amp; media)</text>
 
-  <!-- Sub-group 1: Literature (llmwiki) -->
-  <rect x="26" y="266" width="186" height="178" rx="6" fill="#dcebfb"/>
-  <text x="38" y="285" class="group-title">Literature (llmwiki)</text>
+  <rect x="26" y="182" width="390" height="96" rx="6" fill="#dcebfb"/>
+  <text x="38" y="201" class="group-title">Literature (llmwiki)</text>
+  <rect x="44" y="222" width="150" height="32" class="box medium"/>
+  <text x="119" y="238" class="box-label">llmwiki-query</text>
+  <text x="119" y="270" class="gloss">read-only query</text>
+  <line x1="194" y1="238" x2="246" y2="238" class="arrow" marker-end="url(#arr)"/>
+  <text x="220" y="231" class="edge-label" text-anchor="middle">ingest</text>
+  <rect x="248" y="222" width="150" height="32" class="box medium"/>
+  <text x="323" y="238" class="box-label">llmwiki-collect</text>
+  <text x="323" y="270" class="gloss">ingest &amp; validate</text>
 
-  <text x="119" y="305" class="gloss">read-only query</text>
-  <rect x="44" y="312" width="150" height="32" class="box medium"/>
-  <text x="119" y="328" class="box-label">llmwiki-query</text>
+  <rect x="432" y="182" width="388" height="96" rx="6" fill="#dcebfb"/>
+  <text x="444" y="201" class="group-title">HTML (self-contained)</text>
+  <rect x="452" y="222" width="160" height="32" class="box medium"/>
+  <text x="532" y="238" class="box-label">zedong-html-blog</text>
+  <text x="532" y="270" class="gloss">standalone pages</text>
+  <rect x="640" y="222" width="160" height="32" class="box medium"/>
+  <text x="720" y="238" class="box-label">zedong-html-slides</text>
+  <text x="720" y="270" class="gloss">offline decks</text>
 
-  <line x1="119" y1="344" x2="119" y2="380" class="arrow" marker-end="url(#arr)"/>
-  <text x="127" y="366" class="edge-label" text-anchor="start">ingest</text>
+  <!-- Bridges: think & research -> literature; write -> HTML -->
+  <path d="M 88 94 L 88 119 L 336 119" class="arrow"/>
+  <path d="M 336 94 L 336 180" class="arrow" marker-end="url(#arr)"/>
+  <text x="344" y="108" class="edge-label" text-anchor="start">literature</text>
+  <path d="M 622 94 L 622 180" class="arrow" marker-end="url(#arr)"/>
+  <text x="630" y="108" class="edge-label" text-anchor="start">medium sub-skills</text>
 
-  <rect x="44" y="382" width="150" height="32" class="box medium"/>
-  <text x="119" y="398" class="box-label">llmwiki-collect</text>
-  <text x="119" y="430" class="gloss">ingest &amp; validate</text>
+  <!-- Standalone verbatim guides: nothing points here -->
+  <rect x="12" y="306" width="822" height="56" rx="8" fill="#f0f0f0" stroke="#9a9a9a" stroke-dasharray="4 3"/>
+  <text x="26" y="339" class="band-title">Standalone guides (Zhuang Liu Lab, verbatim)</text>
+  <rect x="452" y="318" width="160" height="32" class="box guide"/>
+  <text x="532" y="334" class="box-label">zlab-writing-guide</text>
+  <rect x="640" y="318" width="160" height="32" class="box guide"/>
+  <text x="720" y="334" class="box-label">zlab-figure-guide</text>
 
-  <!-- Sub-group 2: Standalone verbatim guides (no parent points here) -->
-  <rect x="228" y="266" width="234" height="178" rx="6" fill="#f0f0f0" stroke="#9a9a9a" stroke-dasharray="4 3"/>
-  <text x="240" y="285" class="group-title">Standalone: Zhuang Liu Lab, verbatim</text>
-
-  <text x="345" y="305" class="gloss">paper writing</text>
-  <rect x="258" y="312" width="174" height="32" class="box guide"/>
-  <text x="345" y="328" class="box-label">zlab-writing-guide</text>
-
-  <rect x="258" y="382" width="174" height="32" class="box guide"/>
-  <text x="345" y="398" class="box-label">zlab-figure-guide</text>
-  <text x="345" y="430" class="gloss">paper figures &amp; tables</text>
-
-  <!-- Sub-group 3: HTML (self-contained) -->
-  <rect x="478" y="266" width="342" height="178" rx="6" fill="#dcebfb"/>
-  <text x="490" y="285" class="group-title">HTML (self-contained)</text>
-
-  <rect x="492" y="340" width="152" height="32" class="box medium"/>
-  <text x="568" y="356" class="box-label">zedong-html-blog</text>
-  <text x="568" y="388" class="gloss">standalone pages</text>
-
-  <rect x="656" y="340" width="156" height="32" class="box medium"/>
-  <text x="734" y="356" class="box-label">zedong-html-slides</text>
-  <text x="734" y="388" class="gloss">offline decks</text>
-
-  <!-- Parent -> Child bridge 1: think & research -> Literature -->
-  <path d="M 88 94 L 88 203 L 336 203" class="arrow"/>
-  <path d="M 336 94 L 336 244 L 119 244 L 119 264" class="arrow" marker-end="url(#arr)"/>
-  <text x="344" y="153" class="edge-label" text-anchor="start">literature</text>
-
-  <!-- Parent -> Child bridge 2: zedong-write -> HTML -->
-  <path d="M 622 94 L 622 244 L 649 244 L 649 264" class="arrow" marker-end="url(#arr)"/>
-  <text x="630" y="153" class="edge-label" text-anchor="start">medium sub-skills</text>
-
-  <!-- ================= RIGHT COLUMN: STANDALONE ACTIONS ================= -->
-
-  <rect x="848" y="12" width="224" height="446" rx="8" fill="#fbf1ec"/>
+  <!-- Standalone actions -->
+  <rect x="848" y="12" width="224" height="350" rx="8" fill="#fbf1ec"/>
   <text x="862" y="32" class="band-title">Standalone actions</text>
 
-  <!-- Mail -> Daily sub-block -->
-  <rect x="862" y="44" width="196" height="148" rx="6" fill="#f5e1d7"/>
-  <text x="960" y="61" class="gloss">triage 3 inboxes</text>
-  <rect x="880" y="68" width="160" height="32" class="box ops"/>
-  <text x="960" y="84" class="box-label">zedong-mail</text>
+  <rect x="880" y="60" width="160" height="32" class="box ops"/>
+  <text x="960" y="76" class="box-label">zedong-audit</text>
+  <text x="960" y="106" class="gloss">whole-repo audit</text>
 
-  <line x1="960" y1="100" x2="960" y2="128" class="arrow" marker-end="url(#arr)"/>
-  <text x="968" y="118" class="edge-label" text-anchor="start">feeds</text>
+  <rect x="880" y="156" width="160" height="32" class="box ops"/>
+  <text x="960" y="172" class="box-label">zedong-ci</text>
+  <text x="960" y="202" class="gloss">failing workflows</text>
 
-  <rect x="880" y="130" width="160" height="32" class="box ops"/>
-  <text x="960" y="146" class="box-label">zedong-daily</text>
-  <text x="960" y="178" class="gloss">morning briefing</text>
+  <rect x="880" y="252" width="160" height="32" class="box ops"/>
+  <text x="960" y="268" class="box-label">zedong-quant-note</text>
+  <text x="960" y="298" class="gloss">quant notes</text>
 
-  <!-- Independent single-purpose actions -->
-  <rect x="880" y="214" width="160" height="32" class="box ops"/>
-  <text x="960" y="230" class="box-label">zedong-audit</text>
-  <text x="960" y="260" class="gloss">whole-repo audit</text>
-
-  <rect x="880" y="275" width="160" height="32" class="box ops"/>
-  <text x="960" y="291" class="box-label">zedong-ci</text>
-  <text x="960" y="321" class="gloss">failing workflows</text>
-
-  <rect x="880" y="336" width="160" height="32" class="box ops"/>
-  <text x="960" y="352" class="box-label">zedong-t3-threads</text>
-  <text x="960" y="382" class="gloss">read-only threads</text>
-
-  <rect x="880" y="397" width="160" height="32" class="box ops"/>
-  <text x="960" y="413" class="box-label">zedong-quant-note</text>
-  <text x="960" y="443" class="gloss">quant notes</text>
-
-  <!-- Footer rule -->
-  <text x="542" y="478" class="note">All 15 skills run only when named by the user, or when a named parent points to it.</text>
+  <text x="542" y="382" class="note">All 12 skills run only when named by the user, or when a named parent points to it.</text>
 </svg>
 </body>
 </html>
