@@ -7,5 +7,6 @@
 - Other people's guides kept verbatim, such as `zlab-*`, stand alone under their own prefix, with their license; no skill of the user's points to them, and their text is not edited except to sync from upstream.
 - A skill runs only when the user names it (`/name` in Claude Code, `$name` in Codex), or when a skill they named links to it. Every skill sets `disable-model-invocation: true` in its front matter and `allow_implicit_invocation: false` in `agents/openai.yaml`, and its `description` ends by saying so, so that no skill starts by itself. Since the model cannot invoke a skill, a parent links a sub-skill by relative path (`../<name>/SKILL.md`).
 - Threads on several machines invoke the skills by name: keep each directory name and its `name:` field.
-- Skills are installed as links (`install.sh`), so a pushed commit takes effect in the next session; other machines pull.
+- `global/AGENTS.md` holds the few rules for every session, whatever the task; `install.sh` links it as the global instructions of Claude Code, Codex and Gemini. A rule goes there only if it holds in every session; a narrower one belongs in a skill.
+- Skills and the global file are installed as links (`install.sh`), so a pushed commit takes effect in the next session; other machines pull and run `install.sh` once.
 - Commit and push to main.

@@ -4,6 +4,10 @@ Zedong Peng's agent skills, split into top-level actions (`zedong-<action>`) and
 
 ![zedong-skill hierarchy](assets/skills-overview.png)
 
+### Every session
+
+- `global/AGENTS.md`: the few rules for every session, linked by `install.sh` as the global instructions of Claude Code, Codex and Gemini.
+
 ### Core actions
 
 - `zedong-think`: thinking through a direction in research, engineering or anything else: stepping back, the question, the experiment, and turning a new idea into a proposal the user decides on.
