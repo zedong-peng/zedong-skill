@@ -24,12 +24,6 @@ Kept verbatim from upstream under CC BY 4.0, and used only when named; none of t
 - `zlab-writing-guide`: [Zhuang Liu Lab's AI/ML paper writing guide](https://github.com/zlab-princeton-internal/writing-guide), synced at `95d019a`.
 - `zlab-figure-guide`: [Zhuang Liu Lab's AI/ML paper figure and table guide](https://github.com/zlab-princeton-internal/figure-guide), synced at `012037c`.
 
-### Standalone actions
-
-- `zedong-audit`: auditing a whole project: fix what is sure, list the rest for review.
-- `zedong-ci`: diagnosing a GitHub Actions workflow that keeps failing.
-- `zedong-quant-note`: recording a strategy, paper or experiment in the quant research repo, judged before it is written down.
-
 They hold taste, not patches: models keep getting stronger, and a rule that corrects today's model soon goes stale.
 
 To install, clone the repo and run `./install.sh`. It links each skill into the user skill directories of Claude Code, Codex and Gemini, or only into the directory given as its argument, so a change here takes effect in the next session.
