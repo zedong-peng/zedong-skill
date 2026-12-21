@@ -17,10 +17,10 @@ Use the target wiki's AGENTS.md and existing conventions.
 - Archive the PDF when available, even if reading TeX.
 - A blog with a corresponding paper: archive the paper; link the blog only if it
   adds evidence. Otherwise archive the blog as one PDF with images, no HTML/TXT copies.
-- Write `note.md` only after reading; max ~200 words (abstract length). It is a reading receipt, not a summary: one-line verdict + what was read (sections/pages/version/commit) + one citable evidence pointer + what was not done. Separate paper claims, code observations, local reproduction, and interpretation in one line each. No full-paper retelling, no table transcription.
+- Write `note.md` only after reading, no longer than an abstract. It is a reading receipt, not a summary: one-line verdict + what was read (sections/pages/version/commit) + one citable evidence pointer + what was not done. Separate paper claims, code observations, local reproduction, and interpretation in one line each. No full-paper retelling, no table transcription.
 - Reference pages describe the source. Analysis for a particular project of the
   user's goes in that project's thread, which links the references.
-- After ingestion, update the topic index; the commit message is the log.
+- After ingestion, update the topic index and commit; the commit message is the log.
 - Validation means checking the layout invariants; report, and fix only with approval.
 - Do not execute downloaded research code or its install/build scripts, upload
-  private material, or delete, commit, or publish wiki content without authorization.
+  private material, or delete, push, or publish wiki content without authorization.
