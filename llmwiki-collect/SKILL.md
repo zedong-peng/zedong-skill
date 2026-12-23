@@ -4,10 +4,11 @@ description: Add papers, code and blog posts to the user's public wiki at zedong
 disable-model-invocation: true
 ---
 
-The wiki is the repo [`zedong-peng/wiki`](https://github.com/zedong-peng/wiki), live at <https://zedongpeng.com/wiki/>. Its `AGENTS.md` has the areas, the format and the bar for a work; follow it. The older private wiki, with its PDFs and per-paper notes, is archived: do not write there.
+The wiki is the repo [`zedong-peng/wiki`](https://github.com/zedong-peng/wiki), live at <https://zedongpeng.com/wiki/>. The older private wiki is archived: do not write there.
 
-- A work is one line that links to the original. Write a page only when the user asks for one.
-- Search with native tools or the bundled [paper-search](paper-search/README.md); check every title, author and link at the source, not from memory.
-- A work the user names goes in; say so if it looks weak. For works you chose, report what you left out and why.
-- The wiki is public and holds knowledge only. Experiments, ideas and what the user said about a work stay out unless they ask for it as their view.
-- Adding includes publishing: commit, push, then check the live page.
+- Add only works the user brings up; say so if one looks weak. Check title, author, year and link at the source; [paper-search](paper-search/README.md) can help.
+- A work is one entry in `_data/topics/<area>.yml`, shared by both languages. Copy an existing one. Links only, no PDFs.
+- One area each, the first that fits: Evaluation (tests, interpretability), Robotics (robots, world models), Agents (weights unchanged), Systems (speed, hardware), Training (the rest).
+- Notes (`<area>/<name>.md` and `zh/`) only when the user asks. Only the user marks them `reviewed`.
+- Keep it plain: no new areas, sections or descriptions. It is public: no experiments, ideas or what the user said about a work.
+- Check with `python3 preview.py`, commit, push, then look at the live page.
