@@ -1,7 +1,11 @@
 ---
 name: llmwiki-query
-description: Answer questions from a personal Markdown wiki without modifying it, using summaries, notes, or archived originals as needed. Use only when the user names this skill, or a skill they named points to it.
+description: Answer questions from the user's public wiki at zedongpeng.com/wiki, and the originals it links to, without modifying it. Use only when the user names this skill, or a skill they named points to it.
 disable-model-invocation: true
 ---
 
-Find the wiki from the request or workspace and follow its `AGENTS.md`; [navigation](references/navigation.md) gives the layout. Cite the evidence used, and say where it runs out. Keep the wiki unchanged; ingestion is [`llmwiki-collect`](../llmwiki-collect/SKILL.md).
+The wiki is the repo [`zedong-peng/wiki`](https://github.com/zedong-peng/wiki); its `AGENTS.md` gives the layout. Start from the works in `_data/topics/` and the few pages.
+
+Most works are only a link, so the wiki tells you what to read, not what it says: open the original before you state a finding, and cite it. Say where the wiki runs out. The older private wiki is archived; its notes were written by AI and mostly not checked by the user, so use them as leads, not as evidence or as the user's view.
+
+Keep the wiki unchanged; adding to it is [`llmwiki-collect`](../llmwiki-collect/SKILL.md).
