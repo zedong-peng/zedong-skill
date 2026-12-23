@@ -4,8 +4,4 @@ description: The user's visual style and reusable template for standalone HTML s
 disable-model-invocation: true
 ---
 
-An HTML deck is one file the user can forward and open offline, with its assets embedded. [The example deck](assets/deck.html) provides a reusable starting point. Editorial taste is in [`zedong-write`](../zedong-write/SKILL.md).
-
-The user prefers a warm ivory cover with a Georgia title, and slides led by the original figures rather than large headings. Short source notes and sparse supporting text leave room for the figures.
-
-Navigation uses short chapter names in the footer, with widths proportional to their share of the slides, instead of page counters.
+A deck is one offline HTML file with its assets embedded; start from [the example deck](assets/deck.html). Warm ivory cover with a Georgia title; slides led by the original figures, with sparse text and short source notes; footer navigation by chapter instead of page numbers. Editorial taste: [`zedong-write`](../zedong-write/SKILL.md).
