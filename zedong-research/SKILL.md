@@ -15,7 +15,7 @@ The user prefers one long-lived owner thread per research line, working in that 
 - The repo holds the line: `CLAUDE.md` has the goal, user-confirmed decisions with their reasons and dates, and project conventions, written few and precise, with stale rules deleted; `notes/` has findings and the owner's working decisions. Keep the current state in these files; history is git.
 - Our results stay in the repo. The llmwiki (private) collects only other people's work we actually read ([`llmwiki-query`](../llmwiki-query/SKILL.md) to read, [`llmwiki-collect`](../llmwiki-collect/SKILL.md) to ingest or validate).
 - On the user's solo repos, the default is to commit and push to main.
-- Prefer brief reports: the result in a line or two, followed by anything the user needs to act on. Routine decisions within the agreed scope belong in the repo. A report is not a stop: if the next step fits the agreed scope and budget, start it.
+- Prefer brief reports: the result in a line or two, followed by anything the user needs to act on. Routine decisions within the agreed scope belong in the repo.
 
 ## Experiment page
 - From its first run, a line keeps an experiment page that a reader can follow while the runs go: its questions, each Testing or Answered, their figures, and every run behind them. Start from https://zedongpeng.com/assets/template/experiment.html and follow its Spec; where the Spec names its author's tools (W&B, Slurm, his writing skills), use the line's own run records and GPU queue, and [`zedong-write`](../zedong-write/SKILL.md). The site repo's `AGENTS.md` says where the page goes and what a copy drops.
