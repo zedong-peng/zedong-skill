@@ -4,4 +4,4 @@ description: Answer questions from the user's public wiki at zedongpeng.com/wiki
 disable-model-invocation: true
 ---
 
-Open <https://zedongpeng.com/wiki/>: one page lists every work with a link to the original. Read the originals that fit and answer from them, not from the titles. To add a work, use [`llmwiki-collect`](../llmwiki-collect/SKILL.md).
+Open <https://zedongpeng.com/wiki/>: each area has a page that lists its works with links to the originals. Read the originals that fit and answer from them, not from the titles. To add a work, use [`llmwiki-collect`](../llmwiki-collect/SKILL.md).
