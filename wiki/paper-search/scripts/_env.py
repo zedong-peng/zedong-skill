@@ -8,7 +8,7 @@ connectors run — no external dependency (not python-dotenv), shell-set vars ta
 
 Search order (first match wins):
   1. .env in an ancestor directory of this script, up to the repository root
-     (scripts/ -> paper-search/ -> llmwiki-collect/ -> skills/ -> repo root)
+     (scripts/ -> paper-search/ -> wiki/ -> skills/ -> repo root)
   2. any skills/<name>/.env under the repository root
 
 The repository root is the nearest ancestor containing .git, and never above
@@ -43,7 +43,7 @@ def load_env_once() -> Optional[Path]:
     _loaded = True
 
     here = Path(__file__).resolve()
-    # scripts/ -> paper-search/ -> llmwiki-collect/ -> skills/ -> repo root
+    # scripts/ -> paper-search/ -> wiki/ -> skills/ -> repo root
     ancestors = list(here.parents)[:5]
     candidates: list[Path] = []
     repo_root = ancestors[-1]

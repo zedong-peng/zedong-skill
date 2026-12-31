@@ -16,8 +16,7 @@ Zedong Peng's agent skills, split into top-level actions (`zedong-<action>`) and
 
 ### Shared sub-skills
 
-- `llmwiki-query`: answering from the [public wiki](https://zedongpeng.com/wiki/) and the originals it links to, read-only.
-- `llmwiki-collect`: adding papers, code and posts to that wiki and publishing it.
+- `wiki`: reading from and updating the [public wiki](https://zedongpeng.com/wiki/) and the primary sources it links to.
 - `zedong-html-slides`: giving a talk as an offline, figure-led HTML deck.
 - `zedong-html-blog`: a standalone HTML blog or survey page, in the site's theme, which follows Anthropic's articles.
 

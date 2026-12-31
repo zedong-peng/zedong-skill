@@ -10,4 +10,4 @@ Before judging a direction, step back: does the problem have taste, is the goal 
 
 Research is the user's leverage; a tool or product benchmark counts only when it answers a research question. The reference is Anthropic's: taste in the question, depth in the evidence.
 
-A new idea becomes a short proposal the user decides on: the question, what already exists (check the wiki with [`llmwiki-query`](../llmwiki-query/SKILL.md)), the gap, and a recommendation. Once approved it runs as a line under [`zedong-research`](../zedong-research/SKILL.md).
+A new idea becomes a short proposal the user decides on: the question, what already exists (check the wiki with [`wiki`](../wiki/SKILL.md)), the gap, and a recommendation. Once approved it runs as a line under [`zedong-research`](../zedong-research/SKILL.md).
